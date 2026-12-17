@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Agreement &amp; Privacy Policy</title>
+    <link rel="alternate" hreflang="ru" href="./privacy-ru.html">
+    <link rel="alternate" hreflang="en" href="./privacy-en.html">
+    <link rel="stylesheet" href="./privacy.css">
+</head>
+<body>
+<h1>User Agreement &amp; Privacy Policy</h1>
+<p><strong>Last updated:</strong> December 15, 2026</p>
+
+<h2>1. Acceptance of Terms &amp; Affirmative Consent</h2>
+<p>By downloading, installing, or tapping "Accept" in the <strong>ImOkMama SMS</strong> or <strong>ImOkMama Call</strong> application (the "App"), you agree to this User Agreement &amp; Privacy Policy. The App operates completely offline on your device, does not request internet access, and never transmits any personal or diagnostic data to external servers, except when you voluntarily initiate sending an email to the developer (Section 5). If you do not agree to these terms, please tap "Decline" and uninstall the App.</p>
+
+<h2>2. Description of Core Functionality (Personal Physical Safety &amp; Emergency Alerts)</h2>
+<p><strong>ImOkMama SMS</strong> / <strong>ImOkMama Call</strong> is an offline personal physical safety and emergency alert utility. It enables the device owner to automatically share their current GPS coordinates with pre-authorized trusted contacts in emergency situations when they cannot answer a call or lack mobile internet connectivity. Depending on the App edition installed, core functionality includes:</p>
+<ul>
+    <li><strong>ImOkMama SMS Edition:</strong> Evaluating incoming SMS messages locally on the device against an exact secret trigger keyword configured by the user and sent exclusively by trusted contacts.</li>
+    <li><strong>ImOkMama Call Edition:</strong> Detecting 3 consecutive incoming calls from a trusted contact within 3 minutes via the Android Caller ID &amp; Spam feature, optionally blocking unknown callers not saved in your contacts.</li>
+    <li><strong>Emergency Location Response:</strong> When the user-configured trigger condition is met (or SOS is activated), automatically retrieving the device's current coordinates and sending a one-time emergency SMS reply with a map link and battery level back to the trusted contact.</li>
+    <li><strong>Optional Low-Battery Alert (20%):</strong> If explicitly enabled by you in settings, when the device battery drops to 20% and is not connected to Wi-Fi, the App automatically sends a one-time SMS with your coordinates to your primary trusted contact.</li>
+</ul>
+<p><strong>Important:</strong> The App operates strictly as an offline personal safety utility triggered only by your explicit configuration or SOS action. The App is not intended for covert surveillance: installation is performed by the device owner or with their explicit, informed consent (Section 6). It is not a substitute for official emergency services.</p>
+
+<h2>3. Prominent Disclosure of Sensitive Permissions</h2>
+<p>To provide emergency safety alerts, the App asks you to grant only the Android system permissions required by your specific edition after you accept this agreement. Immediately before each sensitive system permission request, a separate explanatory screen shows which data will be used and for which feature. The App requests the following permissions:</p>
+<ul>
+    <li><strong>SMS Access:</strong>
+        <ul>
+            <li><em>In ImOkMama Call:</em> Only permission to send SMS messages is requested, used strictly to transmit a one-time emergency alert and map link to your trusted contacts upon a 3-call trigger, SOS action, or optional low-battery alert. The App never reads or receives incoming SMS messages.</li>
+            <li><em>In ImOkMama SMS:</em> Used strictly on your device to detect your user-defined trigger keyword in incoming SMS messages from trusted contacts and send the one-time coordinate reply. Incoming messages are evaluated transiently in memory and are never stored in logs or transmitted online.</li>
+        </ul>
+    </li>
+    <li><strong>Caller ID &amp; Spam Role (ImOkMama Call Edition only):</strong> Used locally on your device to identify incoming calls from your trusted contacts (to count 3 consecutive calls within 3 minutes) and, if enabled by you, to block incoming calls from unknown numbers. Call history is never stored, logged, or shared.</li>
+    <li><strong>Contacts Access (ImOkMama Call Edition only):</strong> Required for the Caller ID &amp; Spam service on modern Android versions (without this permission, the system does not pass the incoming caller's phone number to the App, which is essential to count 3 consecutive calls), as well as for selecting trusted contacts from your address book and locally verifying whether an incoming caller is saved in your contacts when "Spam Block" is enabled. Your address book is never copied, stored, or transmitted.</li>
+    <li><strong>Location ("Precise" and "Allow all the time"):</strong> Accessed strictly on demand at the exact moment an emergency trigger (3 calls, secret SMS keyword, SOS, or optional 20% low-battery alert) occurs—even when the App is closed or running in the background—solely to include your current coordinates in the emergency SMS reply. Location data is processed locally on your device, no location history is maintained, and data is never uploaded to external servers.</li>
+    <li><strong>Network &amp; Wi-Fi State:</strong> Used locally without internet access solely to check whether the device is actively connected to a Wi-Fi network when the low-battery option triggers (to avoid sending SMS while at home or in the office) and to choose the optimal location provider.</li>
+    <li><strong>Battery State:</strong> The battery level is read locally on the device without external transmission solely to power the optional low-battery alert (20%) and to display the battery level in emergency messages.</li>
+    <li><strong>Notifications:</strong> Used to display a persistent active-protection indicator in the notification shade (ensuring transparent background operation), alert you if required permissions are revoked, and notify you if an unexpected app error occurs so you can optionally email a technical report to the developer.</li>
+    <li><strong>Battery &amp; Background Settings:</strong> Requested and recommended in system settings so Android does not pause the background safety service or automatically revoke unused permissions after 90 days of inactivity.</li>
+</ul>
+
+<h2>4. Carrier Charges &amp; SMS Costs</h2>
+<p>Automated safety replies, low-battery notifications, and SOS alerts are sent as standard SMS messages through your mobile carrier. Standard messaging and roaming rates may apply depending on your mobile plan. You are solely responsible for any fees charged by your carrier.</p>
+
+<h2>5. Data Privacy, Offline Architecture &amp; Local Diagnostics</h2>
+<p>The App is built on strict privacy-by-design and offline-first principles:</p>
+<ul>
+    <li><strong>No Internet Access &amp; No Third-Party Analytics:</strong> The App does not request internet permission, contains no advertising modules, analytics counters, or network crash-reporting tools, and never transmits user or device data over the internet.</li>
+    <li><strong>Local-Only Sensitive Data:</strong> Your list of trusted contacts, secret trigger keyword (ImOkMama SMS Edition), selected map provider, and settings are stored exclusively in protected local storage on your device.</li>
+    <li><strong>User-Initiated Diagnostic Logs (Feedback):</strong> The App maintains a local rotating diagnostic log file on your device containing non-personal technical events, crash details, and device/OS metadata—never your secret keyword, SMS contents, phone numbers, or GPS coordinates. These logs remain strictly on your device unless you explicitly choose to save them to a file or email them to the developer via the <strong>Feedback</strong> section using your own email client.</li>
+    <li><strong>Email Inquiries:</strong> If you voluntarily send an inquiry or diagnostic file to the developer via your email client, the developer receives your email address and message contents solely to respond to your request and resolve the technical issue. Once correspondence is complete, your email and attached diagnostic report are deleted. Transmission is handled by your email provider under its terms; the App itself has no internet access.</li>
+    <li><strong>Data Retention &amp; Deletion:</strong> Because all settings, trusted contacts, and logs are stored exclusively locally on your device and are never uploaded to external servers, retention is controlled entirely by you. You can permanently delete all App data at any time by clearing the App's storage in Android system settings or uninstalling the App.</li>
+</ul>
+
+<h2>6. Trusted Contacts, Anti-Stalkerware Policy &amp; User Responsibilities</h2>
+<p>You are solely responsible for managing your safety settings, trusted contacts list, and keeping your secret trigger keyword (if applicable) confidential. By using the App, you confirm and agree:</p>
+<ul>
+    <li>that you have the legal capacity to accept this agreement (or are acting with the consent of a parent or legal guardian);</li>
+    <li>to install and configure the App solely on your own device or on a loved one's device with their explicit, informed consent;</li>
+    <li>never to use the App for covert surveillance (stalkerware) or tracking third parties without their knowledge and consent;</li>
+    <li>to add only trusted individuals who have consented to receive emergency location alerts from you;</li>
+    <li>to use the App strictly for lawful personal safety purposes and keep your device, SIM card, and system permissions properly configured.</li>
+</ul>
+
+<h2>7. Data Control &amp; User Rights</h2>
+<p>Because all App data is stored exclusively on your device, you can manage it directly at any time without contacting the developer:</p>
+<ul>
+    <li><strong>Access &amp; Modification:</strong> View and edit your trusted contacts list, secret keyword, and operating preferences directly on the App's main screen;</li>
+    <li><strong>Withdrawal of Consent &amp; Stopping Processing:</strong> Disable protection at any time by tapping "Stop" inside the App or revoking system permissions in Android settings;</li>
+    <li><strong>Complete Deletion:</strong> Permanently erase all settings and logs by clearing the App's storage in Android settings or uninstalling the App, or request deletion of any previously emailed support inquiry via the contact in Section 11.</li>
+</ul>
+
+<h2>8. Limitation of Liability</h2>
+<p>The App is provided "as is" and "as available" without warranties of any kind. Delivery of emergency SMS replies and GPS accuracy depend on mobile network coverage, satellite signal, device battery level, and operating system power-saving restrictions. To the fullest extent permitted by applicable law, the developer shall not be liable for any direct or indirect damages resulting from delayed or undelivered SMS messages, inaccurate GPS coordinates, suspension of background services by device manufacturer power-saving mechanisms, or unauthorized access to your device.</p>
+
+<h2>9. Changes to Terms</h2>
+<p>We may update this User Agreement &amp; Privacy Policy from time to time to reflect App improvements or regulatory requirements. The current version is available inside the App and via the link on the App's store listing page. Continued use of the App after an update constitutes acceptance of the revised terms.</p>
+
+<h2>10. Termination &amp; Applicable Law</h2>
+<p>You may stop using the App at any time by disabling protection inside the App or uninstalling it from your device. This agreement is governed by the laws of the Russian Federation; any disputes shall be resolved pre-trial by contacting the developer via Section 11.</p>
+
+<h2>11. Developer Contact Information</h2>
+<p>For any questions, feedback, or inquiries regarding the App and privacy, please contact the developer via the <strong>Feedback</strong> section inside the App or by email at <a href="mailto:agrebnev-work@yandex.ru">agrebnev-work@yandex.ru</a>.</p>
+</body>
+</html>

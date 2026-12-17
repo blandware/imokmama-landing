@@ -1,0 +1,290 @@
+:root {
+    --bg: #ffffff;
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --border-subtle: #e5e7eb;
+    --surface-pill: #f3f4f6;
+    --surface-card: #f9fafb;
+    --vk-blue: #0077ff;
+    --vk-blue-hover: #0066dd;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.page {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    text-align: center;
+}
+
+/* Верхняя панель с переключателем языка */
+.top-bar {
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.lang-switch {
+    display: inline-flex;
+    background-color: var(--surface-pill);
+    padding: 3px;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+}
+
+.lang-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 7px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-btn:hover {
+    color: var(--text-primary);
+}
+
+.lang-btn.active {
+    background-color: #ffffff;
+    color: var(--text-primary);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 760px;
+}
+
+/* Первый экран занимает основную видимую область */
+.hero-section {
+    min-height: calc(100vh - 110px);
+    min-height: calc(100dvh - 110px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    padding: 12px 0 28px;
+}
+
+/* Центральная картинка: по ширине двух кнопок RuStore на ПК (392px) и адаптивная на телефонах */
+.hero-image-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 392px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.title-block h1 {
+    font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.title-block p {
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    color: var(--text-secondary);
+    line-height: 1.5;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+/* Блок кнопок скачивания RuStore */
+.store-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.store-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.store-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.rustore-btn-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.rustore-btn-link:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+.rustore-btn-link img {
+    width: 188px;
+    height: 63px;
+    display: block;
+}
+
+/* Кнопка сообщества ВКонтакте */
+.vk-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 48px;
+    padding: 0 22px;
+    background-color: var(--vk-blue);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.vk-btn:hover {
+    background-color: var(--vk-blue-hover);
+    transform: translateY(-1px);
+}
+
+.vk-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+/* Индексируемый информационный блок с описанием возможностей (ниже первого экрана) */
+.seo-features {
+    width: 100%;
+    text-align: left;
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 8px 0 32px;
+    line-height: 1.65;
+}
+
+.seo-features h2 {
+    font-size: clamp(1.15rem, 2.2vw, 1.35rem);
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-primary);
+}
+
+.seo-features p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.feature-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feature-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+}
+
+.feature-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--vk-blue);
+    font-weight: 700;
+}
+
+.feature-list strong {
+    color: var(--text-primary);
+}
+
+/* Подвал со ссылками на политику конфиденциальности */
+footer {
+    width: 100%;
+    max-width: 760px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 24px;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+footer a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+footer a:hover {
+    color: var(--text-primary);
+    border-bottom-color: var(--text-primary);
+}
+
+@media (max-width: 480px) {
+    .store-buttons {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .hero-image { max-width: 240px; }
+
+    .seo-features {
+        padding: 18px 16px;
+    }
+}

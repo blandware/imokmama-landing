@@ -1,0 +1,10 @@
+# Папка и файлы настроек Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+
+# Системные файлы macOS и Windows
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
