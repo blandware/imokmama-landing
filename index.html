@@ -24,13 +24,18 @@
     <meta property="og:locale" content="ru_RU">
     <meta property="og:title" content="ЯокМама — бесплатный GPS трекер без интернета для Android">
     <meta property="og:description" content="Узнайте местоположение близких по обычному SMS или трём звонкам. Работает без мобильного интернета, подписки и регистрации.">
-    <meta property="og:image" content="./combo_logo.jpeg">
+    <meta property="og:image" content="https://imokmama.blandware.com/ic_launcher-playstore.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:url" content="https://imokmama.blandware.com/">
 
     <!-- Микроразметка Schema.org для поисковых роботов -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
+      "url": "https://imokmama.blandware.com/",
+      "image": "https://imokmama.blandware.com/ic_launcher-playstore.png",
       "name": "ЯокМама — GPS трекер без интернета",
       "operatingSystem": "Android 6.0+",
       "applicationCategory": "UtilitiesApplication",
@@ -44,6 +49,48 @@
       "description": "Бесплатный автономный GPS/ГЛОНАСС трекер для Android без интернета, рекламы и подписок. Отправляет координаты по SMS-запросу или трём входящим звонкам."
     }
     </script>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Какой GPS-трекер работает без интернета и без абонентской платы?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "ЯокМама — бесплатный автономный GPS/ГЛОНАСС трекер для Android, который работает полностью без интернета, рекламы и подписок. Координаты передаются напрямую по обычному SMS в ответ на SMS с кодовым словом («ЯокМама СМС») или 3 последовательных звонка за 3 минуты («ЯокМама Звонок»)."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Нужно ли устанавливать ЯокМама на оба телефона?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Нет, приложение устанавливается только на один Android-смартфон (начиная с Android 6.0, включая устройства Huawei и Honor без сервисов Google). Запросить местоположение можно с любого телефона — iPhone, Android или обычного кнопочного аппарата."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Чем отличаются версии ЯокМама СМС и ЯокМама Звонок?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "«ЯокМама СМС» (Android 6+) отвечает координатами на SMS с кодовым словом и лучше подходит для леса, гор и трассы со слабой связью, а также как маячок в автомобиль. «ЯокМама Звонок» (Android 10+) отправляет координаты после 3 дозвонов за 3 минуты без чтения входящих SMS и включает встроенный «Антиспам» от незнакомых номеров."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Как работает авто-SMS при низком заряде батареи (20%)?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "При включении опции «Низкий заряд» телефон автоматически отправит SMS с координатами и пометкой LOW_BATTERY на основной контакт, когда заряд снизится до 20% и телефон не подключён к Wi-Fi."
+                    }
+                }
+            ]
+        }
+    </script>
+
 
     <link rel="stylesheet" href="./styles.css">
 </head>
@@ -69,12 +116,12 @@
                 </div>
 
                 <!-- Официальные кнопки скачивания из RuStore -->
+                <!-- Официальные кнопки скачивания из RuStore -->
                 <div class="store-buttons">
                     <div class="store-card">
                         <span class="store-label">ЯокМама СМС (Android 6+)</span>
-                        <a id="link-rustore-sms"
-                           class="rustore-btn-link"
-                           href="#"
+                        <a class="rustore-btn-link"
+                           href="https://www.rustore.ru/catalog/app/com.blandware.imokmama?utm_source=landing&amp;utm_medium=rustore_badge&amp;utm_campaign=landing_ru"
                            target="_blank"
                            rel="noopener noreferrer">
                             <img src="./rustore-color-light.svg" width="188" height="63" alt="Скачать ЯокМама СМС из RuStore">
@@ -83,9 +130,8 @@
 
                     <div class="store-card">
                         <span class="store-label">ЯокМама Звонок (Android 10+)</span>
-                        <a id="link-rustore-call"
-                           class="rustore-btn-link"
-                           href="#"
+                        <a class="rustore-btn-link"
+                           href="https://www.rustore.ru/catalog/app/com.blandware.imokmama.call?utm_source=landing&amp;utm_medium=rustore_badge&amp;utm_campaign=landing_ru"
                            target="_blank"
                            rel="noopener noreferrer">
                             <img src="./rustore-color-light.svg" width="188" height="63" alt="Скачать ЯокМама Звонок из RuStore">
@@ -94,12 +140,13 @@
                 </div>
 
                 <!-- Кнопка сообщества ВКонтакте -->
-                <a id="link-vk" class="vk-btn" href="#" target="_blank" rel="noopener noreferrer">
+                <a class="vk-btn" href="https://vk.ru/gre_fam" target="_blank" rel="noopener noreferrer">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
                     </svg>
                     <span>Сообщество ВКонтакте</span>
                 </a>
+
             </section>
 
             <!-- Индексируемый информационный блок с ключевыми запросами (ниже первого экрана) -->
@@ -115,6 +162,33 @@
                     <li><strong>Совместимость:</strong> работает на смартфонах и планшетах Android 6.0+, включая устройства Huawei и Honor без сервисов Google (HMS).</li>
                 </ul>
             </section>
+
+            <section class="seo-features" aria-label="Частые вопросы">
+                <h2>Частые вопросы (FAQ)</h2>
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>Какой GPS-трекер работает без интернета и без абонентской платы?</summary>
+                        <p><strong>ЯокМама</strong> — бесплатное приложение GPS/ГЛОНАСС трекер для Android без выхода в интернет, серверов, рекламы и подписок. Координаты, точность и заряд батареи отправляются в одном коротком SMS.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Нужно ли устанавливать приложение на оба телефона?</summary>
+                        <p>Нет, приложение ставится только на один Android-смартфон (Android 6.0+, включая Huawei и Honor на HMS). Запросить координаты можно с любого телефона: iPhone, Android или обычного кнопочного аппарата.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Чем отличаются версии «ЯокМама СМС» и «ЯокМама Звонок»?</summary>
+                        <p><strong>«ЯокМама СМС»</strong> срабатывает по кодовому слову в SMS — это надёжнее в лесу, горах и на трассе со слабой связью и расходует минимум заряда. <strong>«ЯокМама Звонок»</strong> (Android 10+) срабатывает после 3 звонков за 3 минуты, не читает входящие SMS и умеет блокировать спам-звонки с незнакомых номеров.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Как работает авто-SMS при разряде батареи до 20%?</summary>
+                        <p>Если включить функцию в настройках, при снижении заряда до 20% и отсутствии подключения к Wi-Fi телефон однократно отправит SMS с пометкой <strong>LOW_BATTERY</strong> и текущими координатами на основной контакт.</p>
+                    </details>
+                </div>
+                <p class="faq-more">
+                    Полная база знаний и инструкция по настройке: <a href="https://vk.ru/@gre_fam-imokmama-faq" target="_blank" rel="noopener noreferrer">Подробный FAQ в группе ВКонтакте →</a>
+                </p>
+
+            </section>
+
 
         </main>
 

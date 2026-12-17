@@ -21,13 +21,18 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="ImOkMama — Free Offline GPS Tracker Without Internet for Android">
     <meta property="og:description" content="Locate loved ones via regular SMS or 3 missed calls. Works completely offline without mobile data, subscriptions, or accounts.">
-    <meta property="og:image" content="./combo_logo.jpeg">
+    <meta property="og:image" content="https://imokmama.blandware.com/ic_launcher-playstore.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:url" content="https://imokmama.blandware.com/">
 
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
+            "url": "https://imokmama.blandware.com/",
+            "image": "https://imokmama.blandware.com/ic_launcher-playstore.png",
             "name": "ImOkMama — Offline GPS Tracker",
             "operatingSystem": "Android 6.0+",
             "applicationCategory": "UtilitiesApplication",
@@ -41,6 +46,48 @@
             "description": "Free offline GPS/GLONASS safety tracker for Android without internet access, ads, or subscriptions. Automatically sends coordinates via SMS on keyword or 3 consecutive incoming calls."
         }
     </script>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Which GPS tracker app works completely without internet?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "ImOkMama is a free offline GPS/GLONASS tracker app for Android with zero internet permissions, no cloud servers, and no subscriptions. It sends coordinates directly via standard SMS upon receiving a secret keyword SMS (ImOkMama SMS) or 3 consecutive incoming calls within 3 minutes (ImOkMama Call)."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Do I need to install the app on both phones?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. ImOkMama is installed only on the tracked Android phone (Android 6.0+, including Huawei and Honor HMS devices). Location requests can be sent from any phone—iPhone, Android, or a basic feature phone."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What is the difference between ImOkMama SMS and ImOkMama Call?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "ImOkMama SMS (Android 6+) replies to an SMS trigger keyword and works best in areas with intermittent signal such as forests, mountains, or highways. ImOkMama Call (Android 10+) replies after 3 missed calls within 3 minutes, requires no READ_SMS permission, and includes optional unknown-caller spam blocking."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How does the 20% low-battery automatic SMS alert work?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "When enabled in settings, if the battery drops to 20% and the phone is not connected to Wi-Fi, ImOkMama automatically sends a one-time LOW_BATTERY SMS with current GPS coordinates to your primary trusted contact."
+                    }
+                }
+            ]
+        }
+    </script>
+
 
     <link rel="stylesheet" href="./styles.css">
 </head>
@@ -70,9 +117,8 @@
             <div class="store-buttons">
                 <div class="store-card">
                     <span class="store-label">ImOkMama SMS (Android 6+)</span>
-                    <a id="link-rustore-sms"
-                       class="rustore-btn-link"
-                       href="#"
+                    <a class="rustore-btn-link"
+                       href="https://www.rustore.ru/catalog/app/com.blandware.imokmama?utm_source=landing&amp;utm_medium=rustore_badge&amp;utm_campaign=landing_en"
                        target="_blank"
                        rel="noopener noreferrer">
                         <img src="./rustore-color-light.svg" width="188" height="63" alt="Get ImOkMama SMS on RuStore">
@@ -81,9 +127,8 @@
 
                 <div class="store-card">
                     <span class="store-label">ImOkMama Call (Android 10+)</span>
-                    <a id="link-rustore-call"
-                       class="rustore-btn-link"
-                       href="#"
+                    <a class="rustore-btn-link"
+                       href="https://www.rustore.ru/catalog/app/com.blandware.imokmama.call?utm_source=landing&amp;utm_medium=rustore_badge&amp;utm_campaign=landing_en"
                        target="_blank"
                        rel="noopener noreferrer">
                         <img src="./rustore-color-light.svg" width="188" height="63" alt="Get ImOkMama Call on RuStore">
@@ -92,12 +137,13 @@
             </div>
 
             <!-- VK Community button -->
-            <a id="link-vk" class="vk-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <a class="vk-btn" href="https://vk.ru/gre_fam" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
                 </svg>
                 <span>VK Community</span>
             </a>
+
         </section>
 
         <!-- Indexable SEO feature summary below the fold -->
@@ -113,6 +159,34 @@
                 <li><strong>Broad compatibility:</strong> works on Android 6.0+ smartphones and tablets, including Huawei and Honor devices without Google Play Services (HMS).</li>
             </ul>
         </section>
+
+        <section class="seo-features" aria-label="Frequently Asked Questions">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>Which GPS tracker app works completely without internet?</summary>
+                    <p><strong>ImOkMama</strong> is a free offline GPS/GLONASS safety tracker for Android with zero internet access, no cloud servers, and no subscriptions. It delivers a map link, accuracy radius, timestamp, and battery level in a single SMS.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Do I need to install the app on both phones?</summary>
+                    <p>No. Install it only on the tracked Android smartphone (Android 6.0+, including Huawei and Honor HMS devices). Anyone in your trusted contacts can request coordinates from an iPhone, Android, or basic feature phone.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What is the difference between ImOkMama SMS and ImOkMama Call?</summary>
+                    <p><strong>ImOkMama SMS</strong> triggers on a secret SMS keyword—ideal for hiking, remote roads with weak signal, and ultra-low battery drain. <strong>ImOkMama Call</strong> (Android 10+) triggers after 3 calls within 3 minutes, never reads incoming SMS, and blocks spam calls from unknown numbers.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How does the 20% low-battery auto-SMS work?</summary>
+                    <p>When enabled, if the battery reaches 20% while disconnected from Wi-Fi, the phone automatically sends a one-time <strong>LOW_BATTERY</strong> SMS with coordinates to your primary contact.</p>
+                </details>
+            </div>
+            <p class="faq-more">
+                Full knowledge base &amp; setup guide: <a href="https://vk.ru/@gre_fam-imokmama-faq" target="_blank" rel="noopener noreferrer">Detailed FAQ in our VK Community (Russian) →</a>
+            </p>
+
+
+        </section>
+
 
     </main>
 

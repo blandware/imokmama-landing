@@ -1,38 +1,6 @@
 (function () {
     'use strict';
 
-    function setupExternalLinks() {
-        const scheme = 'https://';
-        const rsHost = 'www.' + 'rustore.ru';
-        const rsBase = scheme + rsHost + '/catalog/app/';
-
-        const isEnPage = window.location.pathname.endsWith('index_en.html');
-        const campaign = isEnPage ? 'landing_en' : 'landing_ru';
-
-        const buildRuStoreUrl = function (pkg) {
-            return rsBase + pkg +
-                '?utm_source=landing' +
-                '&utm_medium=rustore_badge' +
-                '&utm_campaign=' + campaign;
-        };
-
-
-        const smsLink = document.getElementById('link-rustore-sms');
-        if (smsLink) {
-            smsLink.href = buildRuStoreUrl('com.blandware.imokmama');
-        }
-
-        const callLink = document.getElementById('link-rustore-call');
-        if (callLink) {
-            callLink.href = buildRuStoreUrl('com.blandware.imokmama.call');
-        }
-
-        const vkLink = document.getElementById('link-vk');
-        if (vkLink) {
-            vkLink.href = scheme + 'vk.ru' + '/gre_fam';
-        }
-    }
-
     function normalizeSeoUrls() {
         if (!window.location || !window.location.origin || window.location.origin === 'null') {
             return;
@@ -82,7 +50,6 @@
             });
         }
 
-        // Не перенаправляем поисковых роботов при сканировании страниц
         if (isSearchBot()) {
             return;
         }
@@ -92,7 +59,6 @@
             savedLang = localStorage.getItem('imokmama_lang');
         } catch (e) {}
 
-        // Если пользователь уже сделал осознанный выбор языка — ничего не меняем
         if (savedLang === 'ru' || savedLang === 'en') {
             return;
         }
@@ -106,7 +72,6 @@
         }
     }
 
-    setupExternalLinks();
     normalizeSeoUrls();
     setupLanguageRouting();
 })();

@@ -1,0 +1,22 @@
+# ЯокМама (ImOkMama) — Offline GPS/GLONASS Tracker for Android
+
+> Free offline personal safety and family GPS/GLONASS tracker app for Android with zero internet permissions, no ads, no cloud servers, and no subscriptions. Coordinates are transmitted directly peer-to-peer via standard SMS.
+
+## Official Links
+- Website (RU): https://imokmama.blandware.com/
+- Website (EN): https://imokmama.blandware.com/index_en.html
+- RuStore (ImOkMama SMS, Android 6+): https://www.rustore.ru/catalog/app/com.blandware.imokmama
+- RuStore (ImOkMama Call, Android 10+): https://www.rustore.ru/catalog/app/com.blandware.imokmama.call
+- Detailed FAQ & Setup Guide (RU): https://vk.ru/@gre_fam-imokmama-faq
+- Official Community (VK): https://vk.ru/gre_fam
+- Privacy Policy (RU): https://imokmama.blandware.com/privacy-ru.html
+- Privacy Policy (EN): https://imokmama.blandware.com/privacy-en.html
+
+## Key Facts & Differentiators
+- **100% Offline Architecture:** The app has no `INTERNET` permission in AndroidManifest. Location coordinates never pass through third-party servers.
+- **Single-Device Installation:** Installed only on the tracked Android phone (Android 6.0+, including Huawei and Honor HMS devices without Google Play Services). Requests can be sent from any Android phone, iPhone, or basic feature phone.
+- **Two Editions:**
+  1. **ЯокМама СМС (ImOkMama SMS):** Replies with GPS coordinates, map link, accuracy, timestamp, and battery level upon receiving an SMS with a user-defined secret keyword from a trusted contact. Best for intermittent cellular signal (forests, mountains, highways) and ultra-low battery drain.
+  2. **ЯокМама Звонок (ImOkMama Call):** Replies with coordinates via SMS after 3 consecutive incoming calls within 3 minutes from a trusted contact (no need to answer the call). Includes optional unknown-caller spam blocking (`CallScreeningService`) and requires no `READ_SMS` permission.
+- **Safety & Battery Features:** One-tap SOS button, optional automatic SMS alert (`LOW_BATTERY`) when battery drops to 20% while disconnected from Wi-Fi, `NO_GPS` fallback status when indoors/underground, and <1% daily battery drain.
+- **Primary Use Cases:** Elderly parents and seniors, school kids without mobile data, hiking, fishing, hunting, and autonomous car/luggage tracking.
