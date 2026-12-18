@@ -68,8 +68,21 @@
         const isCisLang = sysLang.startsWith('ru') || sysLang.startsWith('be') || sysLang.startsWith('kk');
 
         if (!isCisLang && !isEnPage) {
-            window.location.replace('./index_en.html');
+            var targetUrl = './index_en.html';
+            var params = new URLSearchParams(window.location.search);
+
+            if (document.referrer && document.referrer.indexOf(window.location.origin) !== 0) {
+                params.set('utm_referrer', document.referrer);
+            }
+
+            var queryString = params.toString();
+            if (queryString) {
+                targetUrl += '?' + queryString;
+            }
+
+            window.location.replace(targetUrl);
         }
+
     }
 
     normalizeSeoUrls();

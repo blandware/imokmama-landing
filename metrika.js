@@ -28,6 +28,16 @@
 
     // Цели на клики по кнопкам скачивания RuStore и перехода в группу ВКонтакте
     document.addEventListener('click', function (e) {
+        var summary = e.target.closest('summary');
+        if (summary) {
+            var details = summary.parentElement;
+            // Срабатывает только при открытии закрытого пункта (до переключения атрибута open)
+            if (details && !details.hasAttribute('open')) {
+                window.ym(COUNTER_ID, 'reachGoal', 'open_faq');
+            }
+            return;
+        }
+
         var link = e.target.closest('a');
         if (!link || !link.href) return;
 
@@ -39,4 +49,5 @@
             window.ym(COUNTER_ID, 'reachGoal', 'click_vk');
         }
     });
+
 })();
